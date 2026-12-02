@@ -52,6 +52,12 @@ La constitución y la spec se revisan con el usuario sobre documentos concretos.
 
 ## Revisión humana y planificación
 
+### Orden obligatorio en modo docente
+
+- En un proyecto nuevo, termina primero la entrevista. Después crea o actualiza `docs/constitution.md` y `AGENTS.md`, muestra ambos y detente para que el usuario los apruebe.
+- No crees ni modifiques `spec.md` hasta que ambos documentos existan y el usuario los haya aprobado expresamente para el proyecto. Pedir la especificación, el proceso completo o una pregunta adicional no sustituye esa aprobación. Si la constitución y las instrucciones ya están aprobadas, reutilízalas.
+- Si ya existe un borrador de especificación anterior a esa aprobación, consérvalo sin cambios. Tras aprobar los documentos base, contrasta el borrador con ellos y preséntalo para revisión antes de pasar al plan. Esta pausa obligatoria solo se aplica al modo docente.
+
 Aplica spec-first con continuidad spec-anchored: specs, planes, tareas, código y pruebas permanecen coherentes. No es spec-as-source ni permiso para regenerar toda la app sin revisión. El usuario debe poder revisar documentos, diseño, código y tests; la salida del agente no certifica por sí sola la intención.
 
 En el modo docente presenta cada fase para revisión antes de avanzar, incluidos plan y tareas. Respeta un encargo explícito de varias fases sin repetir autorizaciones. AGENTS y constitución se preparan al comienzo en el orden útil para el proyecto y no se recrean para cada funcionalidad.
